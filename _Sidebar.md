@@ -15,5 +15,6 @@
 
 * [[Getting Started]]
 * [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_114)
- - [[Dust Stone]]
+    -[[Dust Stone]]
+    -[[Dust Logs]]
 * [Items](github.com/Mowmaster/Dust/wiki/Items_114)
