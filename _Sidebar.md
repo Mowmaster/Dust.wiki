@@ -14,6 +14,6 @@
 ### [WIP]Dust 1.14 ###
 
 * [[Getting Started]]
-## * [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_114) ## 
-* [[Dust Stone]]
+* [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_114)
+ - [[Dust Stone]]
 * [Items](github.com/Mowmaster/Dust/wiki/Items_114)
