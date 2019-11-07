@@ -1,7 +1,7 @@
 ### Dust 1.8 ###
 
-* [Blocks](https://github.com/Mowmaster/Dust/wiki/Blocks_18)
-* [Items](https://github.com/Mowmaster/Dust/wiki/Items_18)
+* [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_18)
+* [Items](github.com/Mowmaster/Dust/wiki/Items_18)
 
 ### Dust 1.12 ###
 
