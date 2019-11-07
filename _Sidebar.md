@@ -8,11 +8,11 @@
 * [[Getting Started]]
 * [[Spell Crafting]]
 * [[Pedestal Item Routing]]
-* [[Blocks]]
-* [[Items]]
+* [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_112)
+* [Items](github.com/Mowmaster/Dust/wiki/Items_112)
 
 ### [WIP]Dust 1.14 ###
 
 * [[Getting Started]]
-* [[Blocks]]
-* [[Items]]
+* [Blocks](github.com/Mowmaster/Dust/wiki/Blocks_114)
+* [Items](github.com/Mowmaster/Dust/wiki/Items_114)
