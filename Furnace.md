@@ -9,6 +9,10 @@ This upgrade works like a normal furnace (it smelts stuff at 8 items per coal/ch
 ### How It Works: ###  
 Pedestal Looks for an inventory below it, It searches for any items that can be smelted, it then checks to make sure it can hold the smelted items in the pedestal inventory, lastly it checks to make sure there is enough fuel in reserves to smelt what is there.  
   
+### Redstone Control ###  
+* Signal - Shuts off all Functions
+* No Signal (default) - Items Get Smelted/ Fuel Gets Used  
+  
 ### Recommended Setup: ###  
 * Placing a Chest, and then placing a Pedestal against it (Shift-R Click with pedestal in hand).
 * Having a way to put items to be smelted in the chest.
