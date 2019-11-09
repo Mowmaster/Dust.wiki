@@ -1,6 +1,8 @@
 ### Dust ###
-
-
+  
+Current Version:  
+1.12 - Dust 0.003.5  
+  
 <details open>
 <summary>[[Getting Started]]</summary>
 
