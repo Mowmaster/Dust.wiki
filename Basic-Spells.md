@@ -6,8 +6,8 @@
 Throw [[Dust]] on ground (more then 5 by default), and light with flint and steel.
 
 ### Explanation of System ###
-Simply Put, RBY Color Mixing.
-Basically Dust Spells/Effects are based on a few factors... 
+Simply Put, RBY Color Mixing.    
+Basically Dust Spells/Effects are based on a few factors...    
     * RBY Color Mixing
     * Amount of Dust Ignited
 * A simple test of this system would be 5 Red [[Dust]], or really, 5 of any single color [[Dust]] that is not white or black.
