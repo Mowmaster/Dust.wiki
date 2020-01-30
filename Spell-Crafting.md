@@ -1,5 +1,3 @@
-# Spell Crafting #
-
 ### Requirements: ###
     1. Dust, The more the better, you'll probably be doing some experimenting.
     2. Flint and Steel - This is how you ignite the dust to get an effect/spell to activate.
