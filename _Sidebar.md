@@ -96,6 +96,7 @@ Current Version:
     * [[Sinister Earth]]
     * [[Crystal Spikes]]
 * [[Machine Blocks]]
+    * [[Crystal Cluster]]
     * [[Furnace Tier 0]]
     * [[Furnace Tier 1]]
     * [[Crystal Crusher Tier 0]]
