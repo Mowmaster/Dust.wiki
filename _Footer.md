@@ -1,5 +1,1 @@
-* [[Getting Started]]    
-* [[Spell Crafting]]    
-* [[Pedestal Item Routing]]    
-* [[Blocks]]    
-* [[Items]]
+   
