@@ -17,4 +17,7 @@ Basically Dust Spells/Effects are based on a few factors...
 The reverse is also true, Black [[Dust]] Corrupts the effect, So 5 red and 1 black will give Weakness for 6 Seconds, 5 red and 10 black will yield Weakness 2 for 15 Seconds, so on and so forth.
 
 ## Advanced Use ##
-* For those who like math and doing exact calculations, Primary colors are comprised of 2 parts red(2r)/blue(2b)/yellow(2y), Secondary colors are made up of 1 part of each primary color, so purple dust is 1r + 1b, green is 1y+1b, and orange is 1r+1y this may all seem confusing, but all spell/effect recipes are created using color%'s,  For Example, Fire Resistance is 25% red and 75% blue, so you could follow this by using 25 red dust and 75 blue dust, or you could math it out and use 3 purple dust and 3 blue dust.
+* For those who like math and doing exact calculations, Primary colors are comprised of 2 parts red(2r)/blue(2b)/yellow(2y), Secondary colors are made up of 1 part of each primary color, so purple dust is 1r + 1b, green is 1y+1b, and orange is 1r+1y this may all seem confusing, but all spell/effect recipes are created using color%'s,  For Example, Fire Resistance is 25% red and 75% blue, so you could follow this by using 25 red dust and 75 blue dust, or you could math it out and use 3 purple dust and 3 blue dust.    
+    
+### Similar Systems ###
+Check out [[Crystal Cluster]] Its a very similar system, a bit more limited, but they are basically "Mini Beacons" of effects that never run out.
