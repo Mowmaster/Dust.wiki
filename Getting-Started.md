@@ -11,7 +11,7 @@ When you First load into a world, if you want to rush into Dust content, there a
 Once you get a good supply of dust and a few crystals, then you can really start to experiment with the various "magic" systems in the mod.
 
 Some systems to try out:
-[Spell Crafting]
-[Crystal Clusters]
-
+[[Spell Crafting]]
+[[Crystal Cluster]]
+[[Pedestal Item Routing]
 
