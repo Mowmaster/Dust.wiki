@@ -13,5 +13,5 @@ Once you get a good supply of dust and a few crystals, then you can really start
 Some systems to try out:
 [[Spell Crafting]]
 [[Crystal Cluster]]
-[[Pedestal Item Routing]
+[[Pedestal Item Routing]]
 
