@@ -8,8 +8,8 @@ Throw [[Dust]] on ground (more then 5 by default), and light with flint and stee
 ### Explanation of System ###
 Simply Put, RBY Color Mixing.    
 Basically Dust Spells/Effects are based on a few factors...    
-    * RBY Color Mixing
-    * Amount of Dust Ignited
+1. RBY Color Mixing    
+2. Amount of Dust Ignited    
 * A simple test of this system would be 5 Red [[Dust]], or really, 5 of any single color [[Dust]] that is not white or black.
 * Using the simple test, igniting the 5 red [[Dust]] will give us an effect of Strength for 5 Seconds.
 * A second simple test, mixing colors, 5 Red [[Dust]] and 5 Blue [[Dust]], when ignited will give us Resistance for 10 seconds, If your familiar with RBY color mixing, red + blue = purple. So in this test, 10 purple dust will have the same effect.
