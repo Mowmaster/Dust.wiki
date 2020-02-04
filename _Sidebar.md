@@ -116,3 +116,23 @@ Current Version:
     * [[Pedestal Upgrade]]
 
 </details>
+
+<details>
+<summary>[[Effects]]</summary>
+
+*Flight
+*Quickness
+*Quick Swimmer
+*Drowning
+*Envigoration
+*Magnetism
+*Step Up
+*Petrification
+*Slow Fall
+*Harvester
+*Grower
+*Tiller
+*Sower
+*Void Storage
+
+</details>
