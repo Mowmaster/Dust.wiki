@@ -120,19 +120,19 @@ Current Version:
 <details>
 <summary>[[Effects]]</summary>
 
-*Flight
-*Quickness
-*Quick Swimmer
-*Drowning
-*Envigoration
-*Magnetism
-*Step Up
-*Petrification
-*Slow Fall
-*Harvester
-*Grower
-*Tiller
-*Sower
-*Void Storage
+* [[Flight]]
+* [[Quickness]]
+* [[Quick Swimmer]]
+* [[Drowning]]
+* [[Envigoration]]
+* [[Magnetism]]
+* [[Step Up]]
+* [[Petrification]]
+* [[Slow Fall]]
+* [[Harvester]]
+* [[Grower]]
+* [[Tiller]]
+* [[Sower]]
+* [[Void Storage]]
 
 </details>
