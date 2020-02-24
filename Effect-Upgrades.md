@@ -1,4 +1,4 @@
-# GOING AWAY IN NEXT VERSION #
+# GOING AWAY IN NEXT VERSION (1.12 - Dust 0.003.6+) #
 
 ## Dev Thoughts ##
 Effects on players is cool and all, but wouldn't be nice if you could put effects on something else and have it sit there and effect the area for you? Trust me, tethering pigs to fence works, but this item works 10 times better.
