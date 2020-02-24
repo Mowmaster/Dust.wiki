@@ -7,4 +7,4 @@ This will only put items in an inventory if there are stacks to be filled, it wi
 It also goes through each stack in a chest (if there are duplicate stacks) putting 1 item in each stack at a time until the stack is full.
 
 ## Intended Use ##
-For use with the [[Crafting]] upgrade to restock the inventory being used to store the crafting recipe.
+For use with the [[Crafter]] upgrade, to restock the inventory being used to store the crafting recipe.
