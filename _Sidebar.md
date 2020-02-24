@@ -100,7 +100,7 @@ Current Version:
     * [[Furnace Tier 0]]
     * [[Furnace Tier 1]]
     * [[Crystal Crusher Tier 0]]
-    * [[Item Pedestal]]
+    * [[Pedestal]]
 </details>
 
 <details>
