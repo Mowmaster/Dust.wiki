@@ -6,4 +6,4 @@ This Will Eventually be the "Research" Book used to progress in the mods Researc
 Nothing, Creative Only
 
 ## Planned ##
-In the "Final" 1.12 version (next) this will be used to get entries on items and blocks in the mod with more detailed information. the initial entry will point to this wiki.
+Scrapped the idea i had for using it, use the wiki or ingame advancements instead.
