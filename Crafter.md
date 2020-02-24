@@ -3,6 +3,9 @@
   
   
 ### How the Crafter Functions, By Versions. ###
+***
+Version: 1.12 - Dust 0.003.6 (No Changes)
+***
 
 ***
 Version: 1.12 - Dust 0.003.5
