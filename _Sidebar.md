@@ -114,6 +114,7 @@ Current Version:
 * [[Coins]]
     * [[Coin (With Letter)]]
     * [[Pedestal Upgrade]]
+* [[Crystal Wrench]]
 
 </details>
 
