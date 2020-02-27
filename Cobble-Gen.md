@@ -4,7 +4,6 @@
 4.	***
 5.	Version: 1.12 - Dust 0.003.6
 6.	***
-7.	Generates Cobblestone
 8.	 
 9.	### How It Works: ###  
 10.	Generates cobble in the pedestals inventory
