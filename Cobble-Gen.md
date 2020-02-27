@@ -13,7 +13,7 @@
 14.	* No Signal (default)
 15.	 
 16.	### Recommended Setup: ###  
-17.	Reviewer_Recommended_Setup||this upgrade can be setup by linking the cobble generator pedestal to a pedestal with an export upgrade on top of a chest or other inventory
+17.	This upgrade can be setup by linking the cobble generator pedestal to a pedestal with an export upgrade on top of a chest or other inventory.
 18.	 
 19.	### Crafting: ###  
 20.	Recipe_Here
