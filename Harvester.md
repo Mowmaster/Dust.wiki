@@ -18,6 +18,8 @@
 14.	
 15.	 
 16.	### Crafting: ###  
+![2020-02-28_14 07 11](https://user-images.githubusercontent.com/19509531/75585039-d070ab00-5a36-11ea-9f89-c307c05d84ed.png)
+
 17.	 [A][H][]
 18.	[][][]
 19.	[][][]
