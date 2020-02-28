@@ -13,7 +13,7 @@
 13.	Must be set up on top of the inventory you want input filtered on
 14.	 
 15.	### Crafting: ###  
-16.	![Recipe](https://drive.google.com/open?id=1ZmLpDbBUKsIz5qSalpnbqJEGQ3475xZ9)
+16.	![Enchanted Filter](https://user-images.githubusercontent.com/10681506/75502012-3279d380-5997-11ea-9e28-27776f63da74.PNG)
 17.	[C][B][]
 18.	[][][]
 19.	[][][]
