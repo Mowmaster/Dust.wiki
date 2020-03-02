@@ -22,7 +22,7 @@
 18.	[M][B][]
 19.	[][][]
 20.	[][][]
-21.	A= “[Magnet Upgrade]” B= Bottle of Enchanting
+21.	M= “[Magnet Upgrade]” B= Bottle of Enchanting
 22.	 
 23.	 
 24.	## Particle Effects ##  
