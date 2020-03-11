@@ -11,6 +11,7 @@
 7.	 
 8.	### Usage and features ###  
 Used for decorative building and crafting Can be turned into dust stone bricks walls and slabs and stairs.
+Dust stone Slabs can be place vertically by shift clicking
 
 ### Crafting: ### 
 ![2020-03-10_15 35 11](https://user-images.githubusercontent.com/19509531/76357380-94b2cc80-62e5-11ea-8395-85ca6c8173dd.png)
