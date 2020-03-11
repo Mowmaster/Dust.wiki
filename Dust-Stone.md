@@ -14,6 +14,9 @@ Used for decorative building and crafting Can be turned into dust stone bricks w
 
 ### Crafting: ### 
 ![2020-03-10_15 35 11](https://user-images.githubusercontent.com/19509531/76357380-94b2cc80-62e5-11ea-8395-85ca6c8173dd.png)
+![2020-03-11_16 36 22](https://user-images.githubusercontent.com/19509531/76467219-1a527d00-63b7-11ea-9a44-f44e40d4c17e.png)
+![2020-03-11_16 31 16](https://user-images.githubusercontent.com/19509531/76467222-1c1c4080-63b7-11ea-8def-16db90214584.png)
+
   
 This recipe works with all colors of dust producing dust stone the same color as the dust used.
 dust stone and dust stone bricks can be crafted into stairs slabs and walls like regular stone can
