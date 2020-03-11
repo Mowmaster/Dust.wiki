@@ -83,9 +83,6 @@ Current Version:
 <summary>[[Blocks]]</summary>
 
 * [[Dust Stone]]
-    * [[Dust Stone Slab]]
-    * [[Dust Stone Stair]]
-    * [[Dust Stone Wall]]
 * [[Dust Tree Products]]
 * [[Utility Blocks]]
     * [[Enchanted Farmland]]
