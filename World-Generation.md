@@ -1,9 +1,12 @@
-Currently Dust adds Trees and Some Structures to the World Gen.
+Currently World Gen is just the Crystal Geodes.
+![Geodes](https://user-images.githubusercontent.com/10681506/144702952-17908373-3d6a-4c92-b35e-50a9f3ac9618.png)
 
-## Trees ##
-Red, Blue, Yellow, Purple, Green, Orange, White, Black
-These all can be harvested for Logs, Saplings, and a reasonable amount of [[Dust]]
-The Leaves Currently Do Not Decay, but the [[Pedestal Upgrades]], [[Chopper]] makes quick work of things of you want to make a tree farm.
+These Geodes Spawn: 
+- Blocks of Crystal, 
+- Crystal Nodes, and
+- Clusters of Crystals.
 
-## Structures ##
-A few Structures Exist, most are extremely rare but their loot consists of Blocks of Ore, Blocks of Metal, [[Crystal Ore Cluster]]'s, and mob spawners usually not found in vanilla dungeons
+
+
+
+Eventually there are plans to add Dungeons, Villager Homes, Ancient Ruins, Dimensions, and a plethora of other ambient Generation.
