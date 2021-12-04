@@ -4,6 +4,6 @@
 - Right Click `Specific Item` in Offhand (Inserts `Specific` Item)
 - Left Click `Specific Item` in Offhand (Removes a **Single** `Specific` Item from the Pedestal)
 
-The specific Item in this case is a `Block of Glowstone`.
+The **Specific Item** in this case is a `Block of Glowstone`.
 
 This will make the Pedestal emit light, the light level is 15.
