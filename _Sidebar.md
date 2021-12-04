@@ -8,7 +8,7 @@ Current Version:
 
 * [[World Generation]]
 
-<details>
+<details open>
 <summary>[[Pedestals]]</summary>
 
 * [[Linking]]
