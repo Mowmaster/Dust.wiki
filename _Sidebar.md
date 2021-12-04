@@ -1,134 +1,85 @@
 ### Dust ###
   
 Current Version:  
-1.12 - Dust 0.003.5  
+1.18 - Dust 1.18.001  
   
 <details open>
 <summary>[[Getting Started]]</summary>
 
-* [[Research Tome]]
 * [[World Generation]]
-* [[Mobs]]
-
-</details>
 
 <details>
-<summary>[[Spell Crafting]]</summary>
-
-* [[Basic Spells]]
-* [[Spell Scrolls]]
-* [[Trap Spells]]
-* [[Effect Arrows]]
-* [[Effect Upgrades]]
-* [[Adding Effects To Pedestals]]
-
-</details>
-
-<details>
-<summary>[[Pedestal Item Routing]]</summary>
+<summary>[[Pedestals]]</summary>
 
 * [[Linking]]
-
-<details>
-<summary>[[Pedestal Upgrades]]</summary>
-
-* [[Import]]
-* [[Export]]
-* [[Import (Single)]]
-* [[Restocking (Single Export)]]
-* [[Dropper]]
-* [[Chopper]]
-* [[Crafter]]
-* [[Block Placer]]
-* [[Block Breaker]]
-* [[Cobble Gen]]
-* [[Quarry]]
-* [[Effect]]
-    * [[Magnetism]]
-    * [[Harvester]]
-    * [[Grower]]
-    * [[Sower (Planter)]]
-    * [[Teleportation]]
-* [[Filter (By ItemStack)]]
-* [[Filter (By Item)]]
-* [[Filter (By Mod)]]
-* [[Filter Enchanted]]
-* [[Filter Food]]
-* [[Filter Blacklist (By ItemStack)]]
-* [[Filter Blacklist (By Item)]]
-* [[Filter Blacklist (By Mod)]]
-* [[Filter Enchanted Blacklist]]
-* [[Filter Food Blacklist]]
-* [[Furnace]]
-* [[Animal Mature-er]]
-* [[Animal Breeder]]
-* [[Liquid Collector]]
-* [[Liquid Placer]]
-* [[EXP Collector]]
-* [[EXP Relay]]
-* [[EXP Dropper]]
-* [[EXP Tank]]
-* [[EXP Bottler]]
-* [[EXP Anvil/Repairer]]
-* [[EXP Enchanter]]
-
-
+* [[Auto Linking]]
+* [[Interactions]]
+* [[Transfer Types]]
+* [[Misc]]
+    * [[Glowstone]]
+    * [[Redstone IO]]
+    * [[Buckets]]
+    * [[Modifiers]]
+    * [[When Broken]]
 </details>
 
 </details>
 
-    
-        
+
+
 <details>
 <summary>[[Blocks]]</summary>
 
-* [[Dust Stone]]
-* [[Dust Tree Products]]
-* [[Utility Blocks]]
-    * [[Enchanted Farmland]]
-    * [[Sinister Earth]]
-    * [[Crystal Spikes]]
-* [[Machine Blocks]]
-    * [[Crystal Cluster]]
-    * [[Furnace Tier 0]]
-    * [[Furnace Tier 1]]
-    * [[Crystal Crusher Tier 0]]
-    * [[Pedestal]]
+* [[Crystal Node]]
+    * [[Block of Crystal]]
+    * [[Cluster of Crystals]]
+* [[Crystal Stone]]
+    * [[Crystal Stone Slabs]]
+    * [[Crystal Stone Stairs]]
+* [[Pedestals]]
+
 </details>
 
 <details>
 <summary>[[Items]]</summary>
 
-* [[Scrolls]]
-    * [[Wiki Notes]]
-    * [[Blank Scroll]]
-    * [[Scroll (With Letter)]]
-    * [[Spell Scroll]]
-* [[Coins]]
-    * [[Coin (With Letter)]]
-    * [[Pedestal Upgrade]]
-* [[Crystal Wrench]]
+* [[Color Applicator]]
+* [[Tools]]
+    * [[Linking Tools]]
+    * [[Upgrade Tool]]
+    * [[Filter Tool]]
+    * [[Tag Tool]]
+    * [[Dev Tool]]
+* [[Upgrades]]
+    * [[Upgrade Base]]
+    * [[Import]]
+    * [[Export]]
+* [[Filters]]
+    * [[Filter Base]]
+    * [[Item Filter]]
+    * [[ItemStack Filter]]
+    * [[Durability Filter]]
+    * [[isEnchanted Filter]]
+    * [[Enchanted Count Filter]]
+    * [[Enchanted Fuzzy Filter]]
+    * [[Enchanted Exact Filter]]
+    * [[isFood Filter]]
+    * [[Mod Filter]]
+    * [[Restricted Filter]]
+    * [[Tag Filter]]
+* [[Augments]]
+    * [[Round Robin]]
+    * [[No Collide]]
+    * [[Particle and Render]]
+* [[Crystal]]
 
 </details>
 
 <details>
-<summary>[[Effects]]</summary>
+<summary>[[Changelogs]]</summary>
 
-* [[Flight]]
-* [[Quickness]]
-* [[Quick Swimmer]]
-* [[Drowning]]
-* [[Envigoration]]
-* [[Magnetism]]
-* [[Step Up]]
-* [[Petrification]]
-* [[Slow Fall]]
-* [[Harvester]]
-* [[Grower]]
-* [[Tiller]]
-* [[Sower]]
-* [[Void Storage]]
+* [[1.18.000]]
+* [[1.18.001]]
+
 
 </details>
-
-[[Textures and Models]]
