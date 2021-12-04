@@ -8,6 +8,6 @@
 ### Transport Types
 - Items (Any items) `Displayed with the item rotating on top of the pedestal`
 - Fluids (Any fluid, including the custom Immersive Engineering Potion Fluids) `Pedestal emits a BLUE particle when fluid is present`
-- Energy (This is RF, which a majority of tech mods use as their energy source) `Pedestal emits a RED particle when fluid is present`
-- Experience (This is Dust Specific Experience, There will be a way to convert other mods 'xp' into Experience for Dust Machines to use later) `Pedestal emits a GREEN particle when fluid is present`
+- Energy (This is RF, which a majority of tech mods use as their energy source) `Pedestal emits a RED particle when energy is present`
+- Experience (This is Dust Specific Experience, There will be a way to convert other mods 'xp' into Experience for Dust Machines to use later) `Pedestal emits a GREEN particle when experience is present`
 - Gasses ??? (Not currently Implemented, but might be possible later if mods with gasses are ported to 1.18+)
