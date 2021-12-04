@@ -14,3 +14,11 @@ Pedestals can send 4 kinds of things:
 - Experience (At a default rate of 10 levels or 160 points per second) A green particle will display when there is experience in the pedestal.
 
 You can also use [[Modifiers]] to effect the rate at which it transfers at for a period of time, modifiers only effect the 1 pedestal it is applied to, so modifying a long line of pedestals would require giving the modifier to each pedestal in the chain.
+
+Pedestals can have Various other things insert into them:
+- [[Upgrades]]
+- [[Filters]]
+- [[Augments]]
+- [[Glowstone]]
+- Redstone
+
