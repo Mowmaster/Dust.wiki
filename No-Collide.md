@@ -15,7 +15,7 @@
 
 ### [[Interactions]]
 - Left Click `Specific Item in Offhand` (Removes a **Single** `Specific Item` from the Pedestal)
-- Right Click `Specific Item in Offhand` (Inserts `Specific Item`)
+- Right Click `Specific Item in Offhand` **on Block** (Inserts `Specific Item`)
 
 The `Specific Item` is the No Collide Augment, only **1** can be inserted.
 
