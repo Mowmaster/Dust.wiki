@@ -14,3 +14,11 @@
 - Right Click `Specific Item in Offhand` (Inserts `Specific Item`)
 
 The `Specific Item` is the Round Robin Augment, only **1** can be inserted.
+
+### Crafting
+
+![image](https://user-images.githubusercontent.com/10681506/144734270-6058cb15-5614-4f69-9d54-bb201cfb68e5.png)
+
+- Toss (default keybind is 'Q') **Paper** on the ground near a `Parrot` Then Right Click with a [[Linking Tools]] to create the upgrade.
+- The more paper tossed down, the more Augments will be created at once.
+- May work with other animals???
