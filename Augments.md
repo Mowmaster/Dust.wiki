@@ -6,7 +6,8 @@
 ### [[Interactions]]
 - Crouch Left Click `Specific Item in Offhand` (Removes a **Stack of** `Specific Item` from the Pedestal)
 - Left Click `Specific Item in Offhand` (Removes a **Single** `Specific Item` from the Pedestal)
-- Right Click `Specific Item in Offhand` (Inserts `Specific Item`)
+- Right Click `Specific Item in Offhand` **on Block** (Inserts `Specific Item`)
+- Right Click `Specific Item in Offhand` **in Air** (Switches Mode of `Specific Item`)
 
 ### The Current Augments Available
 
