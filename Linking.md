@@ -33,7 +33,7 @@ UnLinking is the Exact Same Process, but with a different success message.
 The Backwards Linking Tool, Uses the Exact Same Process to Link Pedestals, HOWEVER, it links pedestals from Sender to Receiver (The first one you select, sends to the second one you selected)
 
 Other Linking messages you may see:
-- ![image](https://user-images.githubusercontent.com/10681506/144703711-1b79f2e1-3d07-4281-8805-8f13b326338e.png) This one Appears when a [[Pedestal]] Sending items hits its max limit on places it can send to (max of 8)
-- ![image](https://user-images.githubusercontent.com/10681506/144703751-b270da50-0757-4186-b70f-38ccea48267d.png) This happens when you try to link a [[Pedestal]] Back on to itself.
+- ![image](https://user-images.githubusercontent.com/10681506/144703711-1b79f2e1-3d07-4281-8805-8f13b326338e.png) This one Appears when a Pedestal Sending items hits its max limit on places it can send to (max of 8)
+- ![image](https://user-images.githubusercontent.com/10681506/144703751-b270da50-0757-4186-b70f-38ccea48267d.png) This happens when you try to link a Pedestal Back on to itself.
 
 
