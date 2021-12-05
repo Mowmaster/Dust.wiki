@@ -12,3 +12,6 @@ Over time:
 
 For Research:
 - New 'Colors' can only be learned from these Crystal Nodes, so if you want to research every color, you will need to find a Crystal Node for **Every Color**
+
+Misc: 
+- Cannot be Recolored with the [[Color Applicator]]
