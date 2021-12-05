@@ -16,5 +16,5 @@ Eventually this block will be able to be 'Chiseled' into other kind of Blocks.
 With the use of the [[Color Applicator]] you can recolor this block to your liking.
 
 - With the [[Color Applicator]] in your `Offhand` When you place ANY Crystal Stone Block, it will automatically be placed as the Selected Color.
-- Right clicking the [[Color Applicator] on this block will recolor it to that selected color.
+- Right Clicking the [[Color Applicator] on this block will recolor it to that selected color.
 - Crouch Right Clicking the [[Color Applicator]] on this block, will save that color to the Applicator.
