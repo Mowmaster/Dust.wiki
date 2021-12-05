@@ -1,5 +1,6 @@
-![image](https://user-images.githubusercontent.com/10681506/144727777-358913dc-baf3-4d57-80d5-155f0b620672.png)
+## Pedestals can be powered 'off' with a redstone signal, adding redstone to the pedestal reverses its normal behavior.
 
+![image](https://user-images.githubusercontent.com/10681506/144727777-358913dc-baf3-4d57-80d5-155f0b620672.png)
 
 ## [[Interactions]]
 - Crouch Left Click `Specific Item in Offhand` (Removes a **Stack of** `Specific Item` from the Pedestal)
