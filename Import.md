@@ -30,6 +30,10 @@
 - Energy / Experience
 - Fluid / Energy / Experience
 
+## [[Interactions]]
+- Crouch Right Click `Upgrade in Offhand` **in Air** (Cycles the Upgrades 'Mode')
+- Right Click `Upgrade in Offhand` **on Pedestal Block** (Inserts Upgrade)
+
 ## Uses
 - Imports items/fluids/energy/xp from the 'Below' Inventory into the Pedestal.
 
