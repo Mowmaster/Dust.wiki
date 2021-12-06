@@ -1,4 +1,3 @@
-# isEnchanted Filter
 
 ![image](https://user-images.githubusercontent.com/10681506/144787227-c93458b3-ab06-4bfe-9821-f327416250da.png)
 
