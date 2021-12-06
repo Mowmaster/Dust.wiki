@@ -8,6 +8,28 @@
 ![image](https://user-images.githubusercontent.com/10681506/144771991-45f04ae1-66aa-44c4-a47e-a5dca535a11e.png)
 ![image](https://user-images.githubusercontent.com/10681506/144772091-e908da30-5af1-44a5-b6a9-53675a890de7.png)
 
+## Modes
+- Since [[Pedestals]] can simultaneously Transfer Items, Fluids, Energy, and Experience, the Upgrade Can Switch Modes to accommodate Importing any of the 4 you need.
+
+![image](https://user-images.githubusercontent.com/10681506/144773684-75b8efce-af38-4058-9f95-7992c74561e6.png)
+
+### There are 15 Modes in total, each has a Color that corresponds to the Type of material being transferred.
+- Items (Yellow Color)
+- Fluids (Blue)
+- Energy (Red)
+- Experience (Green)
+- Items / Fluid
+- Items / Energy
+- Items / Experience
+- Items / Fluid / Energy
+- Items / Fluid / Experience
+- Items / Energy / Experience
+- Items / Fluid / Energy / Experience
+- Fluid / Energy
+- Fluid / Experience
+- Energy / Experience
+- Fluid / Energy / Experience
+
 ## Uses
 - Imports items/fluids/energy/xp from the 'Below' Inventory into the Pedestal.
 
