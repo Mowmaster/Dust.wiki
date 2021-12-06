@@ -11,7 +11,7 @@
 
 ### How it Works
 - Checks the Configured Filter Inventory for enchanted items, and will allow any enchanted item with an enchant matching any of the enchants in the filter to pass.
-    - **Example#1** Say you setup the filter using an enchanted item with Prot I , Unbreaking III , Thorns III , and Aqua Infinity I on it. An item with Unbreaking I and Sharpness V would be able to pass since it has 'Unbreaking' on it which 'fuzzy' matches the item in the filter.
+    - **Example#1** Say you setup the filter using an enchanted item with `Prot I , Unbreaking III , Thorns III , and Aqua Infinity I` on it. An item with `Unbreaking I and Sharpness V` would be able to pass since it has `'Unbreaking'` on it which 'fuzzy' matches the item in the filter.
 
 
 ## [Interactions](https://github.com/Mowmaster/Dust/wiki/Filters#interactions)
