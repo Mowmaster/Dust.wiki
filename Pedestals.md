@@ -1,5 +1,3 @@
-Pedestals
-
 ![image](https://user-images.githubusercontent.com/10681506/144703915-e56f76e7-f716-40cd-88cc-73686d8b1837.png)
 
 These Blocks are crafted with Crystal Stone Slabs and Crystal Stone. 
