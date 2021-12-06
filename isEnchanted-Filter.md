@@ -12,7 +12,7 @@
 
 ### How it Works
 - Checks Items to Verify if they are Enchanted or not
-    - This filter does not have the ability to store ANY 'Inventory' as a filter it just checks items based on a hardcoded setting)
+    - _This filter does not have the ability to store ANY 'Inventory' as a filter it just checks items based on a hardcoded setting)_
 
 ## Interactions 
 - Right Click `Filter in Offhand` **in Air** (Cycles Filter 'Types')
