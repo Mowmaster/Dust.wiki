@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/10681506/144785090-78ddb14f-88a3-4bf2-affd-ead2b66414fb.png)
 
-- Filters can be inserted into block, doing so filters what can be inserted / extracted from that block.
+- Filters can be inserted into block. Doing so filters what can be inserted / extracted from that block.
 - Because [[Pedestals]] can simultaneously transfer , filters have adapted with having 4 'Modes' that can be setup to work simultaneously as well.
 
 ## Interactions 
