@@ -1,5 +1,3 @@
-# Tag Tool
-
 - Used to Figure out what tags an item has.
 
 ![image](https://user-images.githubusercontent.com/10681506/144768936-40173d7c-66a1-426f-a791-10a885aa39e7.png)
