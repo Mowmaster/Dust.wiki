@@ -1,5 +1,3 @@
-# Color Applicator
-
 ![image](https://user-images.githubusercontent.com/10681506/144762947-69ce482e-792e-4e2f-a289-ca1bbab6f5b4.png)
 
 ## Crafting 
