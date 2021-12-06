@@ -1,4 +1,3 @@
-# Upgrade Base
 ![image](https://user-images.githubusercontent.com/10681506/144771219-298ab0d5-c484-4a47-8d5b-dd0f91eedf8d.png)
 
 - The Base To All Upgrades.
