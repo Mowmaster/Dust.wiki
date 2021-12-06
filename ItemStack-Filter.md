@@ -1,5 +1,3 @@
-# ItemStack Filter
-
 ![image](https://user-images.githubusercontent.com/10681506/144785884-dc9083dc-6469-4bbd-a77b-8ce24043f78a.png)
 
 ## Crafting
