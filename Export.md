@@ -1,5 +1,6 @@
 # Export Upgrade
 
+![image](https://user-images.githubusercontent.com/10681506/144772416-cb89bf0f-4558-4767-a9e7-bd7f67cb8cd8.png)
 
 ## Crafting
 - Crafted from an [[Import]] Upgrade.
