@@ -1,5 +1,3 @@
-# Upgrade Tool
-
 ![image](https://user-images.githubusercontent.com/10681506/144768511-b006112b-23f4-48ee-8b8b-325eb2e8c06b.png)
 
 ## Crafting
