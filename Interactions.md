@@ -1,5 +1,3 @@
-# Interactions
-
 ![Crouch Left Click](https://user-images.githubusercontent.com/10681506/144726049-27f675a5-8623-4f53-b100-c755a2c7d320.png)
 ![Left Click](https://user-images.githubusercontent.com/10681506/144726122-dab50089-796c-427d-b29d-697d3a69b4b7.png)
 ![Crouch Right Click](https://user-images.githubusercontent.com/10681506/144726142-13127ddd-e540-4a58-8ef6-0fc0adbf5aaf.png)
