@@ -9,4 +9,4 @@
 
 ## [[Interactions]]
 - Right Click `Upgrade in Offhand` (Inserts the Upgrade into the Block)
-- Fr Upgrade Removal see: [[Upgrade Tool]]
+- For Upgrade Removal see: [[Upgrade Tool]]
