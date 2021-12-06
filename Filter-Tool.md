@@ -1,5 +1,3 @@
-# Filter Tool
-
 ![image](https://user-images.githubusercontent.com/10681506/144768857-2f7748fc-f6e2-4e63-bd32-87d2ec1f8ea6.png)
 
 ## Crafting
