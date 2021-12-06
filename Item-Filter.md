@@ -1,5 +1,3 @@
-# Item Filter
-
 ![image](https://user-images.githubusercontent.com/10681506/144785572-f78b3663-f4c6-4a2a-8dd1-f3157c32ae88.png)
 
 ## Crafting
