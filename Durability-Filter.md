@@ -1,5 +1,3 @@
-# Durability Filter
-
 ![image](https://user-images.githubusercontent.com/10681506/144786398-b02335f8-b386-43fc-ba4d-d3fd5e0af2ff.png)
 
 ## Crafting
