@@ -1,5 +1,3 @@
-# Filter Base
-
 ![image](https://user-images.githubusercontent.com/10681506/144785233-17aeee81-f224-4ba9-9bff-075174e4080d.png)
 
 - The Base To All Filters.
