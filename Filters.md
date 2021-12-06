@@ -7,6 +7,9 @@
 
 ## Interactions 
 - Crouch Right Click **on Inventory** (Sets the items in the Inventory as the Filters 'Inventory' to Filter By)
+    - ![image](https://user-images.githubusercontent.com/10681506/144782493-2f16f8e7-86c5-4c95-b13a-e83cdc391728.png)
+      ![image](https://user-images.githubusercontent.com/10681506/144782700-7711edb2-081e-47ad-b6a6-baee6a4484cc.png)
+    - Examples of Setup Item / Fluid Modes Above.
     - You will notice the Default texture may not Appear on every 'Mode' of the filter, where it doesn't, you will not have the ability to set the filter 'Inventory'
     ![image](https://user-images.githubusercontent.com/10681506/144780755-4771e1ef-1ace-48c5-8e16-b3fd2cda5ae0.png)
     - For the Image Above, this is all Modes for the [[Item Filter]]. Items/Fluids (Yellow and Blue Colored Ones) have a icon, while the Energy and Experience (Red and Green) ones do not.
