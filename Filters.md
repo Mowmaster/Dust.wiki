@@ -4,7 +4,7 @@
 - Because [[Pedestals]] can simultaneously transfer , filters have adapted with having 4 'Modes' that can be setup to work simultaneously as well.
 
 ## Interactions 
-- Crouch Right Click **on Inventory** (Sets the items in the Inventory as the Filters 'Inventory' to Filter By)
+- Crouch Right Click `Filter in Offhand` **on Inventory** (Sets the items in the Inventory as the Filters 'Inventory' to Filter By)
     - ![image](https://user-images.githubusercontent.com/10681506/144782493-2f16f8e7-86c5-4c95-b13a-e83cdc391728.png)
       ![image](https://user-images.githubusercontent.com/10681506/144782700-7711edb2-081e-47ad-b6a6-baee6a4484cc.png)
     - Examples of Setup Item / Fluid Modes Above.
