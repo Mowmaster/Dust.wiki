@@ -37,6 +37,7 @@ Current Version:
     * [[Crystal Stone Slabs]]
     * [[Crystal Stone Stairs]]
 * [[Pedestals]]
+* [[Crystal Clusters]]
 
 </details>
 
@@ -72,6 +73,19 @@ Current Version:
     * [[No Collide]]
     * [[Particle and Render]]
 * [[Crystal]]
+
+</details>
+
+<details>
+<summary>[[Info For Pack Devs]]</summary>
+
+* [[Crystal Clusters Dev]]
+    * [[Effects Recipes]]
+    * [[Filters Recipes]]
+    * [[Fuels Recipes]]
+    * [[Modifiers Recipes]]
+* [[Crusher Dev]]
+    * [[Crusher Recipes]]
 
 </details>
 
